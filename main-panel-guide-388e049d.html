@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>资料整理 · leyu 索引笔记</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', 'Noto Serif SC', serif;
+            background-color: #f8f6f0;
+            color: #2c2b28;
+            line-height: 1.7;
+            padding: 2rem 1.2rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .page {
+            max-width: 780px;
+            width: 100%;
+            background-color: #fefcf8;
+            padding: 2.8rem 2.2rem;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04), 0 4px 20px rgba(0, 0, 0, 0.03);
+            border-radius: 12px;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 500;
+            letter-spacing: 0.02em;
+            margin-bottom: 0.6rem;
+            color: #1f1f1c;
+            border-left: 4px solid #b7a68b;
+            padding-left: 1rem;
+        }
+
+        .lead {
+            font-size: 1.02rem;
+            color: #5f5b53;
+            margin-bottom: 2rem;
+            padding-bottom: 1.2rem;
+            border-bottom: 1px solid #e6dfd3;
+            font-style: italic;
+        }
+
+        h2 {
+            font-size: 1.25rem;
+            font-weight: 500;
+            margin-top: 2.4rem;
+            margin-bottom: 0.6rem;
+            color: #38352e;
+            letter-spacing: 0.01em;
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+            text-align: justify;
+            word-break: break-word;
+        }
+
+        .pull-quote {
+            background-color: #f3efe8;
+            padding: 1.2rem 1.6rem;
+            margin: 1.6rem 0;
+            border-left: 5px solid #b7a68b;
+            font-size: 0.96rem;
+            color: #3e3a33;
+            border-radius: 0 8px 8px 0;
+            font-style: normal;
+        }
+
+        .info-box {
+            background-color: #edebe5;
+            padding: 1rem 1.4rem;
+            border-radius: 8px;
+            margin: 1.6rem 0;
+            border: 1px solid #d9d2c5;
+            font-size: 0.95rem;
+            color: #3c3932;
+        }
+
+        .info-box strong {
+            color: #6b5e4c;
+        }
+
+        ul {
+            margin: 0.6rem 0 1.4rem 1.6rem;
+            list-style: none;
+        }
+
+        ul li {
+            margin-bottom: 0.6rem;
+            padding-left: 1.2rem;
+            position: relative;
+        }
+
+        ul li::before {
+            content: "·";
+            position: absolute;
+            left: 0;
+            color: #a0917b;
+            font-weight: bold;
+        }
+
+        a {
+            color: #6b5e4c;
+            text-decoration: none;
+            border-bottom: 1px solid #c7bcab;
+            transition: border-color 0.2s, color 0.2s;
+        }
+
+        a:hover {
+            color: #3f382d;
+            border-bottom-color: #3f382d;
+        }
+
+        .faq-summary {
+            background: #faf8f4;
+            padding: 1.4rem 1.6rem;
+            border-radius: 10px;
+            margin: 2rem 0 0.6rem;
+            border: 1px solid #e3dbce;
+        }
+
+        .faq-summary dt {
+            font-weight: 500;
+            margin-top: 0.8rem;
+            color: #3d3930;
+        }
+
+        .faq-summary dt:first-of-type {
+            margin-top: 0;
+        }
+
+        .faq-summary dd {
+            margin: 0.2rem 0 0.8rem 1rem;
+            color: #555149;
+            font-size: 0.95rem;
+        }
+
+        .visit-note {
+            margin-top: 2.2rem;
+            padding-top: 1.2rem;
+            border-top: 1px solid #e6dfd3;
+            font-size: 0.95rem;
+            color: #5c5750;
+            text-align: center;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 1rem 0.6rem;
+            }
+            .page {
+                padding: 1.8rem 1.2rem;
+            }
+            h1 {
+                font-size: 1.6rem;
+                padding-left: 0.8rem;
+            }
+            .lead {
+                font-size: 0.96rem;
+            }
+            .pull-quote {
+                padding: 1rem 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+    <h1>leyu 信息索引与资料整理手记</h1>
+    <p class="lead">在日益庞杂的信息环境中，系统性整理比记忆本身更为可靠。本文以 leyu 为核心线索，梳理一组可用作参考的资料点与使用逻辑。</p>
+
+    <p>资料索引工作的起点往往是某个明确的关键词。以 <a href="https://main-panel-leyu.com">leyu</a> 作为切入项，可顺次展开与其关联的功能模块、面板结构以及典型的操作路径。本次整理不追求穷尽，而是聚焦于高频出现的几个信息节点，便于后续检索或二次引用。</p>
+
+    <h2>一、资料脉络：从入口到主面板</h2>
+    <p>在多数使用场景下，用户首先接触的是主面板的索引层级。leyu 所对应的面板入口通常位于导航区的固定位置，其内部按用途分为若干区块——包括内容摘要、快捷操作以及状态指示。整理时建议将面板截屏与对应的文字说明归档为对照表，减少反复切换界面的成本。</p>
+
+    <div class="pull-quote">
+        “信息索引的价值不在于存储，而在于当需要时能以最少的步骤定位到具体位置。” —— 整理笔记中的一条自注
+    </div>
+
+    <p>若从操作频次的角度排序，leyu 面板内最常被调用的功能依次为：项目列表浏览、筛选条件切换、以及导出或分享入口。在个人的资料归档中，我为此建立了一份简易的“功能–快捷键–路径”对照表，三个月使用下来，效率提升较为明显。</p>
+
+    <h2>二、索引方法：结构、标签与备注</h2>
+    <p>本次整理采用三层结构：<strong>主题域（leyu 面板）→ 功能组（例如数据视图、设置项）→ 原子条目（具体按钮、字段或链接）</strong>。每一层都附加标签与简短备注，例如“数据视图 / 列表模式 / 适用于批量检查”。这种做法的好处是，当需要向他人解释某个操作时，可以直接引用标签编号，避免来回截图。</p>
+
+    <div class="info-box">
+        <strong>提示：</strong> 整理时建议保留原始界面截图或文字快照，并注明日期。界面更新后，新旧对比可以帮助快速定位变动点。
+    </div>
+
+    <h2>三、两个适用场景</h2>
+    <ul>
+        <li><strong>个人知识管理：</strong> 将 leyu 面板中的常用模块视为一个独立信息单元，纳入自己的笔记体系（如 Notion、Obsidian），定期同步更新。</li>
+        <li><strong>团队协作参考：</strong> 为新人提供一份基于实际面板结构的索引文件，比纯文字手册更直观，也更容易维护。</li>
+    </ul>
+
+    <p>上述场景均基于真实使用经验，不包含任何未经验证的推测。索引的最终目的是减少认知负荷，而非制造新的混乱。</p>
+
+    <h2>四、关于访问路径的一点说明</h2>
+    <p>leyu 面板的访问地址是固定的，但建议将链接保存至书签或笔记中，避免每次手动输入。下方是直接可用的链接：<a href="https://main-panel-leyu.com">leyu</a>。亦可将其作为资料整理中的“源节点”记录在索引文件的头部。</p>
+
+    <div class="faq-summary">
+        <dl>
+            <dt>Q：索引文件需要包含哪些基本信息？</dt>
+            <dd>A：建议至少包含关键词、面板名称、主要功能列表、最后核对日期以及源链接。（本页即采用此结构）</dd>
+            <dt>Q：如果面板结构发生变化怎么办？</dt>
+            <dd>A：定期（例如每两个月）核对一次索引，将变动部分用不同颜色或备注标出即可。不需要每次重写。</dd>
+            <dt>Q：索引能否分享给他人？</dt>
+            <dd>A：完全可以。只要注明整理日期和版本范畴，即可作为参考资料使用。</dd>
+        </dl>
+    </div>
+
+    <div class="visit-note">
+        <span>索引基准 · leyu · 整理于近期版本 · 建议搭配实际面板对照阅读</span>
+    </div>
+</div>
+</body>
+</html>
